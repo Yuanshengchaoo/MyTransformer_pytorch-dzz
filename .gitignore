@@ -1,0 +1,3 @@
+encoder_only/checkpoints/
+MyTransformer.pth
+bpe/
